@@ -1,7 +1,7 @@
 version: "1.0"
 projectName: SIQAManual2NovProject
 runtimes:
-- runtimeAlias: Cloud Designtime
+- runtimeAlias: SIQAERTDev2Nov
   assets:
   - name: delay180sec
     type: workflow
