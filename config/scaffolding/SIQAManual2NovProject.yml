@@ -3,7 +3,10 @@ info:
   model: int-scaffold
 packages:
 - name: SIQAManual2NovProject
-  gitBranch: master
+  gitServerName: prabhakaribm_shared
+  gitUrl: https://github.com/prabhakaribm
+  gitUsername: prabhakaribm
+  gitBranch: main
 - name: WmJDBCAdapter
   version: 10.3.0.0.34
   wpmServer: https://packages.webmethods.io
