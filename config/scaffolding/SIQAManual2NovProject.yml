@@ -27,6 +27,12 @@ packages:
   gitUsername: prabhakaribm
   gitBranch: main
 - name: SIQA_TimeoutTest
+  version: "1.0"
+  gitServerName: SIQAGitHubTest_shared
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
+- name: SIQACloudStreamsTests
   gitServerName: SIQAGitHubTest_shared
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
@@ -48,6 +54,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqamanual2nov.integrations:JMS_JNDI_SSL
   packages:
   - name: SIQAManual2NovProject
@@ -64,6 +74,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: jms2wayssl_publisher:jms2wayssl_publisher
   packages:
   - name: JMS2waySSL
@@ -88,6 +102,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqamanual2nov.integrations:L2
   packages:
   - name: SIQAManual2NovProject
@@ -104,6 +122,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqamanual2nov.integrations:L3
   packages:
   - name: SIQAManual2NovProject
@@ -120,6 +142,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqamanual2nov.integrations:L4
   packages:
   - name: SIQAManual2NovProject
@@ -136,6 +162,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqamanual2nov.integrations:L5
   packages:
   - name: SIQAManual2NovProject
@@ -152,6 +182,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: pub.flow:debugLog
   packages:
   - name: WmPublic
@@ -172,6 +206,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqamanual2nov.integrations:SIQAExtendedPropFlow
   packages:
   - name: SIQAManual2NovProject
@@ -188,6 +226,10 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: DADA_ExtendedProperty:maxToStringLength
   packages:
   - name: DADA_ExtendedProperty
