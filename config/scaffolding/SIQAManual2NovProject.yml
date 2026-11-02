@@ -2,12 +2,6 @@ version: "1.0"
 info:
   model: int-scaffold
 packages:
-- name: custom1pack
-  version: "1.0"
-  gitServerName: prabhakaribm_shared
-  gitUrl: https://github.com/prabhakaribm
-  gitUsername: prabhakaribm
-  gitBranch: main
 - name: SIQAManual2NovProject
   gitServerName: prabhakaribm_shared
   gitUrl: https://github.com/prabhakaribm
@@ -46,6 +40,12 @@ packages:
   gitServerName: SIQAGitHubTest_shared
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
+  gitBranch: main
+- name: custom1pack
+  version: "1.0"
+  gitServerName: prabhakaribm_shared
+  gitUrl: https://github.com/prabhakaribm
+  gitUsername: prabhakaribm
   gitBranch: main
 services:
 - serviceName: project.siqamanual2nov.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.operations.actions:DBACc
