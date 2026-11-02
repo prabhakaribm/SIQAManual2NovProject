@@ -1,0 +1,10 @@
+version: "1.0"
+projectName: SIQAManual2NovProject
+runtimes:
+- runtimeAlias: Cloud Designtime
+  assets:
+  - name: delay180sec
+    type: workflow
+    uid: fl175dee98ef2b4d16a6d64a63691bc617
+    stepId: a0
+    reference: SIQA_TimeoutTest:delayfor180Sec
