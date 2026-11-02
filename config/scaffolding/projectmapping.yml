@@ -10,3 +10,7 @@ runtimes:
     reference: SIQA_TimeoutTest:delayfor180Sec
   - name: SIQACloudStreamsTests.SIQACloudStreamsTests:SalesforceCRM51
     type: connection
+  - name: fld_131724708_stage00.projects.flbded6bd1eaf14676be6c6166dfe867ec.integrations:cdFlow
+    type: flow
+    stepId: /0
+    reference: fld_131724708_stage00.projects.flbded6bd1eaf14676be6c6166dfe867ec.WmPackageServiceProvider.SIQACloudStreamsTests:connetorOperations
