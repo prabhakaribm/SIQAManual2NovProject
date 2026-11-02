@@ -2,6 +2,11 @@ version: "1.0"
 info:
   model: int-scaffold
 packages:
+- name: custom1pack
+  gitServerName: prabhakaribm_shared
+  gitUrl: https://github.com/prabhakaribm
+  gitUsername: prabhakaribm
+  gitBranch: main
 - name: SIQAManual2NovProject
   gitServerName: prabhakaribm_shared
   gitUrl: https://github.com/prabhakaribm
@@ -54,6 +59,8 @@ services:
     version: "1.0"
   - name: SIQA_TimeoutTest
     version: "1.0"
+  - name: custom1pack
+    version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
@@ -73,6 +80,8 @@ services:
   - name: JMS2waySSL
     version: "1.0"
   - name: SIQA_TimeoutTest
+    version: "1.0"
+  - name: custom1pack
     version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
@@ -97,6 +106,8 @@ services:
   - name: JMS2waySSL
     version: "1.0"
   - name: SIQA_TimeoutTest
+    version: "1.0"
+  - name: custom1pack
     version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
@@ -126,6 +137,8 @@ services:
     version: "1.0"
   - name: SIQA_TimeoutTest
     version: "1.0"
+  - name: custom1pack
+    version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
@@ -145,6 +158,8 @@ services:
   - name: JMS2waySSL
     version: "1.0"
   - name: SIQA_TimeoutTest
+    version: "1.0"
+  - name: custom1pack
     version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
@@ -166,6 +181,8 @@ services:
     version: "1.0"
   - name: SIQA_TimeoutTest
     version: "1.0"
+  - name: custom1pack
+    version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
@@ -186,6 +203,8 @@ services:
     version: "1.0"
   - name: SIQA_TimeoutTest
     version: "1.0"
+  - name: custom1pack
+    version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
@@ -205,6 +224,8 @@ services:
   - name: JMS2waySSL
     version: "1.0"
   - name: SIQA_TimeoutTest
+    version: "1.0"
+  - name: custom1pack
     version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
@@ -230,6 +251,8 @@ services:
     version: "1.0"
   - name: SIQA_TimeoutTest
     version: "1.0"
+  - name: custom1pack
+    version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
@@ -249,6 +272,8 @@ services:
   - name: JMS2waySSL
     version: "1.0"
   - name: SIQA_TimeoutTest
+    version: "1.0"
+  - name: custom1pack
     version: "1.0"
   - name: WmJDBCAdapter
     version: 10.3.0.0.34
