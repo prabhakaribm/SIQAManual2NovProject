@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">interface</value>
+  <value name="node_subtype">unknown</value>
+  <value name="node_nsName">project.siqamanual2nov</value>
+  <value name="node_pkg">SIQAManual2NovProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Prabhakar.SureshKamate@ibm.com</value>
+    <value name="modifiedBy">Prabhakar.SureshKamate@ibm.com</value>
+    <value name="createdDate">2026-11-02T03:35:55.162112089Z</value>
+    <value name="lastModifiedDate">2026-11-02T03:35:55.162112089Z</value>
+  </record>
+  <value name="is_public">false</value>
+</Values>
