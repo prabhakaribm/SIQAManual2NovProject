@@ -45,9 +45,8 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">Prabhakar.SureshKamate@ibm.com</value>
-    <value name="createdDate">1793590731831</value>
-    <value name="lastModifiedDate">2026-11-02T03:38:51.831719986Z</value>
+    <value name="lastModifiedBy">Prabhakar.SureshKamate@ibm.com</value>
+    <value name="lastModifiedDate">2026-11-02T03:52:16.362767089Z</value>
     <value name="displayName">SIQAAdapterFlow</value>
     <value name="description"></value>
     <array name="appList" type="record" depth="1">
@@ -61,7 +60,7 @@
         <value name="name">Database</value>
         <value name="itemType">APPS</value>
         <record name="operation" javaclass="com.wm.util.Values">
-          <value name="operationName">TestDBConn</value>
+          <value name="operationName">DBACc</value>
           <value name="isCustom">true</value>
           <value name="operationType">actions</value>
           <value name="connectionType">sagcloud</value>
@@ -73,11 +72,11 @@
         <value name="appType">predefined</value>
         <Boolean name="hasAccount">true</Boolean>
         <record name="connection" javaclass="com.wm.util.Values">
-          <value name="connectionName">Database2603</value>
+          <value name="connectionName">Database_1</value>
           <value name="connectionType">IBM webMethods Adapter for JDBC ExtendedConnection</value>
           <null name="description"/>
         </record>
-        <value name="connectionNSName">project.siqamanual2nov.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections:Database2603</value>
+        <value name="connectionNSName">project.siqamanual2nov.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections:Database_1</value>
         <value name="connectionType">IBM webMethods Adapter for JDBC ExtendedConnection</value>
         <value name="type">Adapters</value>
         <value name="version">1.0</value>
@@ -112,14 +111,11 @@
         <number name="nodeIndex" type="Long">0</number>
         <number name="lineNumberForDebug" type="Long">1</number>
         <null name="outputMapSet"/>
+        <value name="nodePathForDebug">0</value>
+        <Boolean name="xmlMapsetSupported">true</Boolean>
       </record>
     </record>
     <value name="modifiedBy">Prabhakar.SureshKamate@ibm.com</value>
-    <record name="edgeServer" javaclass="com.wm.util.Values">
-      <value name="group">Default</value>
-      <value name="id">default</value>
-      <value name="name">Cloud Execution</value>
-    </record>
   </record>
   <value name="svc_in_validator_options">none</value>
   <value name="svc_out_validator_options">none</value>
