@@ -3,6 +3,7 @@ info:
   model: int-scaffold
 packages:
 - name: custom1pack
+  version: "1.0"
   gitServerName: prabhakaribm_shared
   gitUrl: https://github.com/prabhakaribm
   gitUsername: prabhakaribm
@@ -69,6 +70,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: project.siqamanual2nov.integrations:AlertsCRTandERT
   packages:
   - name: SIQAManual2NovProject
@@ -91,6 +94,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: pub.alert:emit
   packages:
   - name: WmPublic
@@ -117,6 +122,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: jms2wayssl_publisher:jms2wayssl_publisher
   packages:
   - name: JMS2waySSL
@@ -147,6 +154,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: project.siqamanual2nov.integrations:L2
   packages:
   - name: SIQAManual2NovProject
@@ -169,6 +178,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: project.siqamanual2nov.integrations:L3
   packages:
   - name: SIQAManual2NovProject
@@ -191,6 +202,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: project.siqamanual2nov.integrations:L4
   packages:
   - name: SIQAManual2NovProject
@@ -213,6 +226,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: project.siqamanual2nov.integrations:L5
   packages:
   - name: SIQAManual2NovProject
@@ -235,6 +250,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: pub.flow:debugLog
   packages:
   - name: WmPublic
@@ -261,6 +278,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: project.siqamanual2nov.integrations:SIQAExtendedPropFlow
   packages:
   - name: SIQAManual2NovProject
@@ -283,6 +302,8 @@ services:
     version: 12.0.0.0.25
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: WmPublic
+    version: 12.1.0.0.1322
 - serviceName: DADA_ExtendedProperty:maxToStringLength
   packages:
   - name: DADA_ExtendedProperty
