@@ -5,6 +5,7 @@ packages:
 - name: SIQAManual2NovProject
   gitBranch: master
 - name: WmJDBCAdapter
+  version: 10.3.0.0.34
   wpmServer: https://packages.webmethods.io
   wpmRegistry: licensed
 services:
@@ -16,7 +17,7 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
-- serviceName: project.siqamanual2nov.integrations:SIQAAdapterFlow
+- serviceName: project.siqamanual2nov.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.operations.actions:DBACc
   packages:
   - name: SIQAManual2NovProject
     version: "1.0"
@@ -24,7 +25,7 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
-- serviceName: project.testman2603_1107b997670941958b8025084af6db48_export.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.operations.actions:TestDBConn
+- serviceName: project.siqamanual2nov.integrations:SIQAAdapterFlow
   packages:
   - name: SIQAManual2NovProject
     version: "1.0"
