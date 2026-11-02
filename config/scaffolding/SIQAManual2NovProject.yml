@@ -4,6 +4,19 @@ info:
 packages:
 - name: SIQAManual2NovProject
   gitBranch: master
+services:
+- serviceName: project.siqamanual2nov.integrations:SIQAAdapterFlow
+  packages:
+  - name: SIQAManual2NovProject
+    version: "1.0"
+- serviceName: project.testman2603_1107b997670941958b8025084af6db48_export.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.operations.actions:TestDBConn
+  packages:
+  - name: pkg_1107b997670941958b8025084af6db48_exported
+    version: "1.0"
+- serviceName: project.siqamanual2nov.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: SIQAManual2NovProject
+    version: "1.0"
 configurationVariables:
   jdbcfunc.SAPTxStore.failFastMode: false
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
